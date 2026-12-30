@@ -1,3 +1,13 @@
-say hi
+![Banner](assets/banner.png)
+
+# NotUpdateDay
+
+Developer working on games, bots, web tools, and self-hosted setups and alot more
+
+## Stack
+
+- Languages: Luau, Python, Go, C#, Gdscript, Rust, all website code 
+- Tools: VS Code, Github, Cloudflare, Linux, more even more
+- Focus: ButterFly , MetaQEm , Elytopia
 
 
